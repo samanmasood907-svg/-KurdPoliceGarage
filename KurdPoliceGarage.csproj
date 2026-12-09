@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net48</TargetFramework>
+    <TargetFramework>net8.0-windows</TargetFramework>
     <PlatformTarget>x64</PlatformTarget>
     <AssemblyName>KurdPoliceGarage</AssemblyName>
   </PropertyGroup>
@@ -11,7 +11,5 @@
     <Reference Include="LemonUI.SHVDN3">
       <HintPath>LemonUI.SHVDN3.dll</HintPath>
     </Reference>
-    <Reference Include="System.Windows.Forms" />
-    <Reference Include="System.Drawing" />
   </ItemGroup>
 </Project>
