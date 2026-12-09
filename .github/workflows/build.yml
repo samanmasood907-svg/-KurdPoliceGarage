@@ -15,4 +15,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: KurdPoliceGarage-Mod
-          path: bin/Release/net48/KurdPoliceGarage.dll
+          path: bin/Release/net8.0-windows/KurdPoliceGarage.dll
